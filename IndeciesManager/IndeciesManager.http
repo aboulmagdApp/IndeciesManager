@@ -1,0 +1,6 @@
+@IndeciesManager_HostAddress = http://localhost:5201
+
+GET {{IndeciesManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
